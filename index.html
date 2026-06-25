@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>臻萃研 EssZenbio：技術革新と製品マトリックス</title>
+    <!-- 使用 Tailwind CSS 進行現代化佈局 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 匯入 Font Awesome 以正確顯示圖示 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- 替換為日文字體 Noto Sans JP -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            background-color: #f8fafc;
+        }
+        .font-brand { font-family: 'Montserrat', 'Noto Sans JP', sans-serif; }
+        .text-emerald-dark { color: #064e3b; }
+        .bg-emerald-dark { background-color: #064e3b; }
+        
+        /* 視覺裝飾 */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border: 1px solid #cbd5e1;
+        }
+        .step-line::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #cbd5e1;
+            z-index: 0;
+        }
+        .molecular-bg {
+            background-image: radial-gradient(#10b981 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            opacity: 0.1;
+        }
+    </style>
+</head>
+<body class="text-slate-900 leading-relaxed">
+
+    <!-- Hero Section -->
+    <header class="relative bg-emerald-dark text-white pt-16 pb-24 px-8 overflow-hidden">
+        <div class="absolute inset-0 molecular-bg"></div>
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <h1 class="text-sm font-bold tracking-[0.2em] uppercase text-emerald-400 mb-4 font-brand">Scientific Innovation</h1>
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                臻萃研 EssZenbio<br>
+                <span class="text-emerald-400">研究開発の転換と処方の実践</span>
+            </h2>
+            <p class="text-lg text-slate-100 opacity-95 max-w-2xl font-light">
+                私たちは従来のスキンケア製品の「工場での事前混合」という枠組みを打ち破り、技術革新を分子変換、活性隔離パッケージ、物理的デリバリーへと拡張し、実質的なデータに裏付けられた高効率なスキンケアエコシステムを構築します。
+            </p>
+        </div>
+        <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl"></div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 -mt-12 relative z-20">
+        
+        <!-- 技術核心數據概覽 -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+            <div class="glass-card p-6 rounded-3xl text-center shadow-xl border-b-4 border-b-emerald-600">
+                <div class="text-sm text-slate-800 font-bold mb-1">物理的吸収の限界</div>
+                <div class="text-3xl font-brand font-extrabold text-emerald-dark">500</div>
+                <div class="text-xs uppercase tracking-widest text-emerald-800 font-bold">Dalton (Da)</div>
+            </div>
+            <div class="glass-card p-6 rounded-3xl text-center shadow-xl border-b-4 border-b-emerald-600">
+                <div class="text-sm text-slate-800 font-bold mb-1">コア変換活性</div>
+                <div class="text-3xl font-brand font-extrabold text-emerald-dark">622</div>
+                <div class="text-xs uppercase tracking-widest text-emerald-800 font-bold">Da (高麗人参加水分解物)</div>
+            </div>
+            <div class="glass-card p-6 rounded-3xl text-center shadow-xl border-b-4 border-b-emerald-600">
+                <div class="text-sm text-slate-800 font-bold mb-1">肌への優しさ・安全性指標</div>
+                <div class="text-3xl font-brand font-extrabold text-emerald-dark">3.5</div>
+                <div class="text-xs uppercase tracking-widest text-emerald-800 font-bold">kD (臨界点)</div>
+            </div>
+            <div class="glass-card p-6 rounded-3xl text-center shadow-xl border-b-4 border-b-emerald-600">
+                <div class="text-sm text-slate-800 font-bold mb-1">サジーのコア成分</div>
+                <div class="text-3xl font-brand font-extrabold text-emerald-dark">Ω-7</div>
+                <div class="text-xs uppercase tracking-widest text-emerald-800 font-bold">バリア修復の宝庫</div>
+            </div>
+        </div>
+
+        <!-- 技術支柱一：分子級精密轉化 -->
+        <section class="mb-20">
+            <div class="flex items-end justify-between mb-10">
+                <div>
+                    <span class="text-emerald-700 font-bold text-sm tracking-widest uppercase mb-2 block">Technology Pillar 01</span>
+                    <h3 class="text-3xl font-bold text-emerald-dark">分子レベルの精密変換</h3>
+                </div>
+                <div class="h-[2px] flex-grow bg-slate-300 ml-8 mb-4 hidden md:block"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- 人參水解 -->
+                <div class="space-y-4">
+                    <div class="bg-white rounded-3xl p-8 border border-slate-300 shadow-md hover:shadow-lg transition-all h-full">
+                        <h4 class="text-xl font-bold mb-4 text-slate-900 flex items-center gap-2">
+                            高麗人参加水分解エキス技術
+                        </h4>
+                        <p class="text-slate-800 text-base leading-relaxed mb-6">
+                            元のサポニンの分子量が大きく、吸収されにくいという限界を克服しました。標的酵素加水分解技術により、高分子サポニン（Rb1 6.58mg/g、高麗人参1gあたり6.58mgのRb1しか抽出できない）を、Rb1 1gあたり生物工学的に切断し、分子量わずか<strong>622 Da</strong>のコンパウンドK（CK）1.28mgに変換します。
+                        </p>
+                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-sm text-slate-800 font-bold">精密変換率</span>
+                                <span class="text-sm text-emerald-800 font-bold">1.28 mg/g (ジンセノサイドCK)</span>
+                            </div>
+                            <div class="w-full bg-slate-300 h-2 rounded-full overflow-hidden border border-slate-100">
+                                <div class="bg-emerald-600 h-full w-[85%]"></div>
+                            </div>
+                        </div>
+
+                        <!-- 科學實證區塊 -->
+                        <div class="mt-6 pt-5 border-t border-slate-200">
+                            <div class="flex items-center gap-2 mb-4">
+                                <i class="fa-solid fa-flask text-emerald-600"></i>
+                                <h5 class="text-emerald-800 font-bold text-[15px]">
+                                    科学的実証：CKサポニン4つの効能
+                                </h5>
+                            </div>
+                            <ul class="space-y-3">
+                                <li class="bg-slate-50 border-l-4 border-emerald-500 rounded-r-xl p-3 shadow-sm">
+                                    <span class="font-bold text-slate-900 block mb-2 text-sm border-b border-slate-200 pb-1">1. ハリとシワ改善（コラーゲンのダブル管理）</span>
+                                    <div class="space-y-1.5 mt-2">
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded-md font-bold mr-2 shrink-0">⬆️ 生成促進</span>
+                                            <span>線維芽細胞を活性化 ➔ <strong class="text-emerald-700">I型コラーゲン</strong>の合成を促進。</span>
+                                        </div>
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 rounded-md font-bold mr-2 shrink-0">💡 実際の効能</span>
+                                            <span>根本からコラーゲンを守り、シワの深さを顕著に減少させ、肌の弾力を取り戻します。</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="bg-slate-50 border-l-4 border-emerald-500 rounded-r-xl p-3 shadow-sm">
+                                    <span class="font-bold text-slate-900 block mb-2 text-sm border-b border-slate-200 pb-1">2. 美白とシミ対策</span>
+                                    <div class="space-y-1.5 mt-2">
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded-md font-bold mr-2 shrink-0">⬇️ 根本から抑制</span>
+                                            <span><strong class="text-emerald-700">チロシナーゼ</strong>活性を低下 ➔ メラニンの合成を減少。</span>
+                                        </div>
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 rounded-md font-bold mr-2 shrink-0">💡 実際の効能</span>
+                                            <span>紫外線によるシミの生成を防ぎ、既存のくすみを薄くし、均一で透明感のある美白効果をもたらします。</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="bg-slate-50 border-l-4 border-emerald-500 rounded-r-xl p-3 shadow-sm">
+                                    <span class="font-bold text-slate-900 block mb-2 text-sm border-b border-slate-200 pb-1">3. 内因性保湿</span>
+                                    <div class="space-y-1.5 mt-2">
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded-md font-bold mr-2 shrink-0">⬆️ 遺伝子のアップレギュレーション</span>
+                                            <span>表皮細胞を刺激し、<strong class="text-emerald-700">ヒアルロン酸合成酵素（HAS2）</strong>の発現を高めます。</span>
+                                        </div>
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded-md font-bold mr-2 shrink-0">🔄 自家生成</span>
+                                            <span>肌自らがヒアルロン酸を生成するよう促す ➔ 内側から外側へ真皮層の水分量を増加させます。</span>
+                                        </div>
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 rounded-md font-bold mr-2 shrink-0">💡 実際の効能</span>
+                                            <span>表面的な保湿の限界を突破し、表皮の防御バリアを強化します。</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="bg-slate-50 border-l-4 border-emerald-500 rounded-r-xl p-3 shadow-sm">
+                                    <span class="font-bold text-slate-900 block mb-2 text-sm border-b border-slate-200 pb-1">4. 光防御と抗酸化（環境ダメージからの保護）</span>
+                                    <div class="space-y-1.5 mt-2">
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded-md font-bold mr-2 shrink-0">🛡️ ダメージの排除</span>
+                                            <span>紫外線によって引き起こされる<strong class="text-emerald-700">活性酸素種（ROS）</strong>を高効率で中和します。</span>
+                                        </div>
+                                        <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                            <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 rounded-md font-bold mr-2 shrink-0">💡 実際の効能</span>
+                                            <span>細胞の酸化ストレスを軽減し、DNAの損傷を防ぎ、「光老化防止シールド」を構築します。</span>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                            <p class="text-[12px] text-emerald-800 mt-4 font-bold bg-emerald-50 px-3 py-2 rounded-lg border border-emerald-100 text-center">
+                                <i class="fa-solid fa-star text-amber-500 mr-1"></i> 注：1.28 mg/gは、優れた臨床的有効性を備えた黄金比の濃度です。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 蜂王漿水解 -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-300 shadow-md hover:shadow-lg transition-all h-full">
+                    <h4 class="text-xl font-bold mb-4 text-slate-900">ローヤルゼリータンパク質のマイルド化プロセス</h4>
+                    <p class="text-slate-800 text-base leading-relaxed mb-6">
+                        元のローヤルゼリータンパク質（MRJPs）は分子量が非常に大きく、<strong>アレルギーを引き起こす可能性がごくわずかにあります</strong>。私たちは最適な酵素を採用し、<strong>低温で長時間</strong>の精密な加水分解により構造を最適化しました。
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-4">
+                        <div class="p-4 bg-emerald-50 rounded-xl border border-emerald-200 text-center">
+                            <span class="block text-xs text-emerald-900 font-bold uppercase mb-1">肌への安全性基準</span>
+                            <span class="text-xl font-bold text-emerald-900 font-brand">&lt; 3.5 kDa</span>
+                        </div>
+                        <div class="p-4 bg-emerald-50 rounded-xl border border-emerald-200 text-center">
+                            <span class="block text-xs text-emerald-900 font-bold uppercase mb-1">機能性マイクロペプチド</span>
+                            <span class="text-xl font-bold text-emerald-900 font-brand">200-600 Da</span>
+                        </div>
+                    </div>
+                    
+                    <!-- 蜂王漿科學實證區塊 -->
+                    <div class="mt-6 pt-5 border-t border-slate-200">
+                        <div class="flex items-center gap-2 mb-4">
+                            <i class="fa-solid fa-microscope text-emerald-600"></i>
+                            <h5 class="text-emerald-800 font-bold text-[15px]">
+                                科学的実証：ペプチドとローヤルゼリー酸の効能
+                            </h5>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="bg-slate-50 rounded-xl p-4 border border-slate-100 shadow-sm">
+                                <span class="font-bold text-slate-900 block mb-2 text-sm border-b border-slate-200 pb-1">1. 高浸透マイクロ分子化と精密なアレルゲン除去</span>
+                                <div class="space-y-2 mt-2">
+                                    <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                        <span class="inline-block px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold mr-2 shrink-0">🛡️ 極上の優しさ</span>
+                                        <span>酵素がアレルギーの原因となる糖鎖を正確に切断します。スキンケア製品を極めてマイルドにし、敏感肌の方でも安全にご使用いただけます。</span>
+                                    </div>
+                                    <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                        <span class="inline-block px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold mr-2 shrink-0">🔬 肌の奥深くまで浸透</span>
+                                        <span>巨大なタンパク質を<strong class="text-emerald-700">&lt; 3000 Da</strong>の加水分解ペプチドに切断し、脂質バリアを容易に通過させます。</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="bg-slate-50 rounded-xl p-4 border border-slate-100 shadow-sm">
+                                <span class="font-bold text-slate-900 block mb-2 text-sm border-b border-slate-200 pb-1">2. ローヤルゼリー酸 (10-HDA) のコア効能</span>
+                                <p class="text-[12px] text-slate-500 mb-2 font-medium">脂溶性が高く、肌に非常に吸収されやすい特性：</p>
+                                <div class="space-y-2">
+                                    <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                        <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 rounded font-bold mr-2 shrink-0">⬆️ コラーゲンの刺激</span>
+                                        <span>TGF-β1の分泌を促進し、I型コラーゲンの合成を刺激し、破壊酵素（MMPs）を抑制します。</span>
+                                    </div>
+                                    <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                        <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 rounded font-bold mr-2 shrink-0">💧 保湿強化</span>
+                                        <span>表皮細胞のフィラグリン（Filaggrin）発現をアップレギュレートし、自己保水力を顕著に向上させます。</span>
+                                    </div>
+                                    <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                        <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 rounded font-bold mr-2 shrink-0">🌿 抗菌・抗炎症</span>
+                                        <span>天然の抗菌特性（アクネ菌に対して）を持ち、赤みや炎症を起こしたニキビ肌を鎮めます。</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="bg-slate-50 rounded-xl p-4 border border-slate-100 shadow-sm">
+                                <span class="font-bold text-slate-900 block mb-2 text-sm border-b border-slate-200 pb-1">3. 短鎖ペプチド群（細胞メッセンジャーと栄養）</span>
+                                <div class="space-y-2 mt-2">
+                                    <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                        <span class="inline-block px-2 py-0.5 bg-blue-100 text-blue-800 rounded font-bold mr-2 shrink-0">🛡️ 抗酸化</span>
+                                        <span>紫外線や汚染によって生じるフリーラジカル（ROS）を中和し、酸化損傷からDNAを保護します。</span>
+                                    </div>
+                                    <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                        <span class="inline-block px-2 py-0.5 bg-blue-100 text-blue-800 rounded font-bold mr-2 shrink-0">🔄 組織修復</span>
+                                        <span>ケラチノサイトと線維芽細胞の増殖を活性化し、レーザー治療後や微小な傷の修復を加速させます。</span>
+                                    </div>
+                                    <div class="flex items-start text-[13px] text-slate-700 leading-relaxed">
+                                        <span class="inline-block px-2 py-0.5 bg-blue-100 text-blue-800 rounded font-bold mr-2 shrink-0">✨ メラニン抑制</span>
+                                        <span>チロシナーゼ活性を効果的に抑制し、根本からメラニンの生成を阻害し、くすみを薄くする効果をもたらします。</span>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 沙棘果技術與效益詳解 -->
+            <div class="mt-8 bg-white rounded-3xl p-8 md:p-12 border border-slate-300 shadow-md">
+                <div class="flex flex-col md:flex-row gap-10 items-start">
+                    <div class="md:w-1/3 text-center sticky top-6">
+                        <div class="rounded-2xl overflow-hidden bg-orange-100 p-6 border border-orange-200 shadow-inner">
+                            <h4 class="text-orange-900 font-bold mt-4 text-2xl tracking-tight">サジー全果実<br>抽出の実践</h4>
+                            <p class="text-[13px] text-orange-800 font-bold mt-2 uppercase tracking-wider">Omega-7 Treasure</p>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h4 class="text-2xl font-bold mb-4 text-emerald-dark">大自然のビタミンの宝庫：エキスの実証と効能</h4>
+                        <p class="text-slate-800 text-[15px] leading-relaxed mb-6">
+                            サジーの全果実を精密な抽出と条件最適化を経て、高純度で高活性なエキスを効果的に抽出します。分析によると、サジーエキスには<strong class="text-orange-600">ビタミンC、フラボノイド、Omega-7</strong>などの重要な栄養成分が豊富に含まれています。
+                        </p>
+                        
+                        <!-- 數據區塊：使用網格與視覺圖標 -->
+                        <div class="mb-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-orange-50 p-4 rounded-2xl border border-orange-100 flex gap-4 items-start shadow-sm">
+                                <div class="w-10 h-10 rounded-full bg-white text-orange-500 flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-droplet text-lg"></i></div>
+                                <div>
+                                    <span class="font-bold text-orange-900 block text-[15px] mb-1">Omega-7 (Ω-7)</span>
+                                    <span class="text-[13px] text-slate-700 leading-relaxed font-medium">皮脂膜のコア成分を模倣し、乾燥によるひび割れを修復し、琥珀のような自然な輝きを与えます。</span>
+                                </div>
+                            </div>
+                            <div class="bg-emerald-50 p-4 rounded-2xl border border-emerald-100 flex gap-4 items-start shadow-sm">
+                                <div class="w-10 h-10 rounded-full bg-white text-emerald-600 flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-leaf text-lg"></i></div>
+                                <div>
+                                    <span class="font-bold text-emerald-900 block text-[15px] mb-1">天然フラボノイド (1.3%)</span>
+                                    <span class="text-[13px] text-slate-700 leading-relaxed font-medium">約 302 Da のマイクロ分子で、優れた肌への浸透力を持ち、環境ストレスに対する高い防御力を提供します。</span>
+                                </div>
+                            </div>
+                            <div class="bg-amber-50 p-4 rounded-2xl border border-amber-100 flex gap-4 items-start shadow-sm">
+                                <div class="w-10 h-10 rounded-full bg-white text-amber-500 flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-sun text-lg"></i></div>
+                                <div>
+                                    <span class="font-bold text-amber-900 block text-[15px] mb-1">マイクロ分子ビタミンC (176 Da)</span>
+                                    <span class="text-[13px] text-slate-700 leading-relaxed font-medium">極小分子は天然の優れた浸透力を持ち、肌の健康的な透明感を維持するのを助けます。</span>
+                                </div>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-2xl border border-blue-100 flex gap-4 items-start shadow-sm">
+                                <div class="w-10 h-10 rounded-full bg-white text-blue-500 flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-layer-group text-lg"></i></div>
+                                <div>
+                                    <span class="font-bold text-blue-900 block text-[15px] mb-1">植物ステロール安定二重膜</span>
+                                    <span class="text-[13px] text-slate-700 leading-relaxed font-medium">経表皮水分蒸散量（TEWL）を効果的に減少させ、肌から失われる水分と油分を閉じ込めます。</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-800 text-[15px] font-bold leading-relaxed mb-5 border-b border-slate-200 pb-3">
+                            これらの検証済みの高付加価値機能性素材を処方に活用することで、肌に以下の具体的な効能をもたらします：
+                        </p>
+
+                        <!-- 沙棘實體功效卡片式列舉 -->
+                        <div class="space-y-4">
+                            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl hover:bg-white hover:shadow-md transition-all">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-shield-halved"></i>
+                                    </div>
+                                    <span class="font-bold text-slate-900 text-base">1. 強力な抗酸化作用と環境ダメージからの保護</span>
+                                </div>
+                                <p class="text-[14px] text-slate-700 leading-relaxed pl-11">
+                                    高含有量の<strong class="text-emerald-700">フラボノイドとビタミンC</strong>が強力な相乗的抗酸化作用を発揮し、肌の老化を引き起こすフリーラジカルを中和し、紫外線や環境ストレスによる酸化ダメージを減少させ、くすみを改善し、肌全体のトーンを明るくします。
+                                </p>
+                            </div>
+
+                            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl hover:bg-white hover:shadow-md transition-all">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <div class="w-8 h-8 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-droplet"></i>
+                                    </div>
+                                    <span class="font-bold text-slate-900 text-base">2. 深層修復と皮脂膜バリアの再構築</span>
+                                </div>
+                                <p class="text-[14px] text-slate-700 leading-relaxed pl-11">
+                                    <strong class="text-orange-600">Omega-7（パルミトレイン酸）</strong>は、植物界では比較的珍しい特殊な脂肪酸です。その構造は人間の皮脂に極めて似ており、表皮に必要な脂質を直接供給し、ダメージを受けた肌バリアの修復を加速させます。乾燥肌、敏感肌、ダメージ肌の鎮静にとくに最適です。
+                                </p>
+                            </div>
+
+                            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl hover:bg-white hover:shadow-md transition-all">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <div class="w-8 h-8 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                    </div>
+                                    <span class="font-bold text-slate-900 text-base">3. コラーゲンの相乗効果促進とエイジングケア・シワ改善</span>
+                                </div>
+                                <p class="text-[14px] text-slate-700 leading-relaxed pl-11">
+                                    エキス中の<strong class="text-amber-600">ビタミンC</strong>は、肌のコラーゲン生成を促進する重要な補酵素です。フラボノイドの保護メカニズムと組み合わせることで、コラーゲンの減少速度を効果的に遅らせ、肌の弾力とハリを向上させ、根本からエイジングケアとシワ改善の科学的な効果を発揮します。
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 技術支柱二：活性隔離包裝 -->
+        <section class="mb-20">
+            <div class="flex items-end justify-between mb-10">
+                <div>
+                    <span class="text-emerald-700 font-bold text-sm tracking-widest uppercase mb-2 block">Technology Pillar 02</span>
+                    <h3 class="text-3xl font-bold text-emerald-dark">活性隔離パッケージ技術</h3>
+                </div>
+                <div class="h-[2px] flex-grow bg-slate-300 ml-8 mb-4 hidden md:block"></div>
+            </div>
+
+            <div class="bg-white rounded-[2.5rem] overflow-hidden border border-slate-300 shadow-xl">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <div class="p-10 md:p-14">
+                        <div class="mb-12">
+                            <h4 class="text-2xl font-bold mb-5 text-slate-900">成分の「化学的監禁」を解除</h4>
+                            <p class="text-slate-800 text-base leading-relaxed">
+                                従来の事前混合製品は、安定性を維持するために<strong>高濃度の界面活性剤や安定剤</strong>を添加する必要があります。これにより活性濃度が薄まるだけでなく、分子が肌に触れる前に長期間の化学的相互作用によって分解・失活してしまいます。
+                            </p>
+                        </div>
+                        <div class="space-y-8">
+                            <div class="flex items-start gap-5">
+                                <div class="w-12 h-12 bg-emerald-100 text-emerald-800 rounded-2xl flex items-center justify-center shrink-0 shadow-sm border border-emerald-200">
+                                    <i class="fa-solid fa-flask-vial text-xl"></i>
+                                </div>
+                                <div>
+                                    <span class="font-bold text-slate-950 text-lg">ベースと美容液の分離戦略</span>
+                                    <p class="text-sm text-slate-800 mt-2 font-medium">[源]、[潤]と活性成分を完全に隔離し、ローヤルゼリー酸、糖鎖除去ローヤルゼリーペプチドアミノ酸、高麗人参加水分解物などのコア活性成分が、使用する瞬間に最高の新鮮なエネルギーを維持できるようにします。</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-5">
+                                <div class="w-12 h-12 bg-emerald-100 text-emerald-800 rounded-2xl flex items-center justify-center shrink-0 shadow-sm border border-emerald-200">
+                                    <i class="fa-solid fa-shield-virus text-xl"></i>
+                                </div>
+                                <div>
+                                    <span class="font-bold text-slate-950 text-lg">抗UV・遮光の物理的保護</span>
+                                    <p class="text-sm text-slate-800 mt-2 font-medium">活性ボトルには抗UV成分が特別に添加されており、紫外線や可視光による光分解反応を物理的に遮断し、実質的な研究開発データによって生み出されたすべての効能を閉じ込めます。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-100 flex items-center justify-center p-10 relative">
+                        <div class="text-center">
+                            <span class="text-sm text-slate-800 font-bold tracking-widest uppercase">Packaging Science</span>
+                            <p class="text-sm text-slate-700 mt-3 italic font-bold">物理的バリア技術：使用の30秒前まで活性指標の安定性を確保</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 技術支柱三：瞬時物理乳化 -->
+        <section class="mb-20">
+            <div class="flex items-end justify-between mb-10">
+                <div>
+                    <span class="text-emerald-700 font-bold text-sm tracking-widest uppercase mb-2 block">Technology Pillar 03</span>
+                    <h3 class="text-3xl font-bold text-emerald-dark">手のひらでの瞬時物理的乳化</h3>
+                </div>
+                <div class="h-[2px] flex-grow bg-slate-300 ml-8 mb-4 hidden md:block"></div>
+            </div>
+
+            <div class="bg-emerald-50 rounded-[2.5rem] p-10 md:p-14 border border-emerald-200 shadow-inner">
+                <div class="flex flex-col md:flex-row gap-12">
+                    <div class="md:w-1/2">
+                        <h4 class="text-2xl font-bold mb-8 text-emerald-950 leading-tight">
+                            実践から理論にいたる<br>革新的な浸透の比較
+                        </h4>
+                        
+                        <div class="space-y-10 relative step-line">
+                            <div class="relative pl-14">
+                                <div class="absolute left-0 w-12 h-12 bg-white border-2 border-emerald-600 rounded-full flex items-center justify-center text-emerald-800 font-bold z-10 shadow-md">1</div>
+                                <h5 class="font-bold text-emerald-950 text-lg">従来の浸透率の限界</h5>
+                                <p class="text-sm text-slate-800 mt-3 leading-relaxed font-medium">
+                                    従来の製品は油と水の安定性を維持するため、大量の界面活性剤に依存して安定した「ミセルクラスター」を形成する必要があります。これらの化学クラスターは体積が大きく、活性成分をその中に「閉じ込め」てしまうため、成分が500 Daのバリアを突破することが難しく、浸透効率が低下します。
+                                </p>
+                            </div>
+                            <div class="relative pl-14">
+                                <div class="absolute left-0 w-12 h-12 bg-white border-2 border-emerald-600 rounded-full flex items-center justify-center text-emerald-800 font-bold z-10 shadow-md">2</div>
+                                <h5 class="font-bold text-emerald-950 text-lg">EssZenbio 物理的エネルギーの飛躍</h5>
+                                <p class="text-sm text-slate-800 mt-3 leading-relaxed font-medium">
+                                    手のひらの温度（34〜36°C）と摩擦によって生じる物理的エネルギーを利用して、瞬時に乳化を実現します。この動的キャリアは極めて活発で表面張力が非常に低く、500 Da以下のマイクロ分子成分を解放して角質層の隙間を素早く通過させ、肌の奥深くへと直接導きます。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 flex items-center justify-center">
+                        <div class="w-full space-y-6">
+                            <!-- 滲透率對比視覺化 -->
+                            <div class="bg-white p-8 rounded-3xl shadow-md border border-slate-200">
+                                <div class="mb-6">
+                                    <div class="flex justify-between text-sm font-bold mb-2 text-slate-500">
+                                        <span>従来の事前混合製品（化学的安定）</span>
+                                        <span>浸透が限定的</span>
+                                    </div>
+                                    <div class="h-3 w-full bg-slate-100 rounded-full overflow-hidden">
+                                        <div class="bg-slate-400 h-full w-[25%] shadow-inner"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-sm font-bold mb-2 text-emerald-800">
+                                        <span>EssZenbio 瞬時物理的乳化</span>
+                                        <span>極めて効果的な浸透</span>
+                                    </div>
+                                    <div class="h-4 w-full bg-slate-100 rounded-full overflow-hidden">
+                                        <div class="bg-emerald-600 h-full w-[95%] shadow-[0_0_10px_rgba(16,185,129,0.3)]"></div>
+                                    </div>
+                                </div>
+                                <p class="text-[11px] text-slate-600 mt-5 italic font-bold">
+                                    * データ説明：物理的エネルギーがマイクロ分子の動力を活性化し、界面活性剤クラスターの障壁を打ち破ります。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 掌心乳化示範影片區塊 -->
+        <section class="mb-20">
+            <div class="flex items-end justify-between mb-10">
+                <div>
+                    <span class="text-emerald-700 font-bold text-sm tracking-widest uppercase mb-2 block">Application Ritual</span>
+                    <h3 class="text-3xl font-bold text-emerald-dark">実践：手のひら乳化の儀式デモンストレーション</h3>
+                </div>
+                <div class="h-[2px] flex-grow bg-slate-300 ml-8 mb-4 hidden md:block"></div>
+            </div>
+            
+            <div class="bg-white rounded-[2.5rem] p-8 border border-slate-300 shadow-xl relative overflow-hidden">
+                <div class="absolute inset-0 molecular-bg opacity-30"></div>
+                <div class="relative z-10 flex flex-col md:flex-row gap-8 items-center">
+                    <div class="md:w-1/3 space-y-4">
+                        <div class="w-12 h-12 bg-emerald-100 text-emerald-800 rounded-2xl flex items-center justify-center shadow-sm border border-emerald-200 mb-4">
+                            <i class="fa-solid fa-play text-xl ml-1"></i>
+                        </div>
+                        <h4 class="text-2xl font-bold text-slate-900 leading-tight">物理的エネルギーの<br>瞬間的な変化を体感</h4>
+                        <p class="text-slate-700 text-sm leading-relaxed">
+                            この短い動画を通じて、手のひらの温度と摩擦力を利用して、水相と油相の美容液を瞬時に乳化させ、マイクロ分子成分を放出し、肌に究極の浸透体験をもたらす方法をはっきりとご覧いただけます。
+                        </p>
+                    </div>
+                    <div class="md:w-2/3 w-full relative">
+                        <div class="relative rounded-2xl overflow-hidden shadow-lg border-4 border-slate-50 bg-black group">
+                            <!-- 影片本體 -->
+                            <video 
+                                id="ritual-video"
+                                src="揉搓_JP.mp4" 
+                                muted
+                                loop
+                                playsinline
+                                class="w-full h-auto max-h-[400px] object-cover cursor-pointer"
+                                poster="源.jpg" 
+                                onclick="toggleMute()"
+                            >
+                                お使いのブラウザは動画の再生に対応していません。
+                            </video>
+                            
+                            <!-- 客製化聲音控制按鈕 -->
+                            <button id="mute-btn" onclick="toggleMute()" class="absolute bottom-4 right-4 bg-black/60 hover:bg-emerald-600/90 text-white p-3 rounded-full backdrop-blur-sm transition-all duration-300 flex items-center justify-center w-12 h-12 shadow-lg group-hover:scale-110">
+                                <i class="fa-solid fa-volume-xmark text-lg" id="mute-icon"></i>
+                            </button>
+                        </div>
+                        <p class="text-[11px] text-slate-500 mt-3 text-right">
+                            * 動画または右下のボタンをクリックすると、音声がオンになります
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 總結與效益 -->
+        <section class="mb-20 text-center">
+            <h3 class="text-3xl font-bold mb-14 text-slate-900 tracking-tight">安全性と実質的な活性の二重の飛躍</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="p-10 bg-white rounded-3xl border border-slate-300 shadow-md">
+                    <div class="w-20 h-20 bg-emerald-50 rounded-full flex items-center justify-center mx-auto mb-8 border border-emerald-100">
+                        <i class="fa-solid fa-shield-halved text-emerald-800 text-3xl"></i>
+                    </div>
+                    <h5 class="font-bold mb-4 text-xl text-slate-950">究極の安全性</h5>
+                    <p class="text-sm text-slate-800 leading-relaxed font-medium">
+                        3.5 kDaの安全臨界点スクリーニングと物理的乳化技術により、化学物質がアレルギーを引き起こす可能性を最小限に抑え、デリケートなバリアを守ります。
+                    </p>
+                </div>
+                <div class="p-10 bg-white rounded-3xl border border-slate-300 shadow-md">
+                    <div class="w-20 h-20 bg-emerald-50 rounded-full flex items-center justify-center mx-auto mb-8 border border-emerald-100">
+                        <i class="fa-solid fa-microscope text-emerald-800 text-3xl"></i>
+                    </div>
+                    <h5 class="font-bold mb-4 text-xl text-slate-950">実質的な高い効能</h5>
+                    <p class="text-sm text-slate-800 leading-relaxed font-medium">
+                        ピークのエネルギーを隔離して閉じ込め、物理的キャリアが深層への浸透を加速させ、高品質な活性エッセンスが本来の科学的価値を直接発揮できるようにします。
+                    </p>
+                </div>
+                <div class="p-10 bg-white rounded-3xl border border-slate-300 shadow-md">
+                    <div class="w-20 h-20 bg-emerald-50 rounded-full flex items-center justify-center mx-auto mb-8 border border-emerald-100">
+                        <i class="fa-solid fa-dna text-emerald-800 text-3xl"></i>
+                    </div>
+                    <h5 class="font-bold mb-4 text-xl text-slate-950">生理的適合性</h5>
+                    <p class="text-sm text-slate-800 leading-relaxed font-medium">
+                        環境パラメーター（気温、湿度、UV）に応じて油分と水分の比率を調整し、AIによる肌状態のインテリジェントな検出に基づいて、処方の科学的特性と組み合わせて「動的処方」を形成し、即時性のあるスキンケアの実践を提供します。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 從學理到配方實務：EssZenbio 產品矩陣 -->
+        <section class="mb-20">
+            <div class="flex items-end justify-between mb-10">
+                <div>
+                    <span class="text-emerald-700 font-bold text-sm tracking-widest uppercase mb-2 block">Product Matrix</span>
+                    <h3 class="text-3xl font-bold text-emerald-dark">理論から処方の実践へ：動的製品マトリックス</h3>
+                </div>
+                <div class="h-[2px] flex-grow bg-slate-300 ml-8 mb-4 hidden md:block"></div>
+            </div>
+            
+            <p class="text-slate-800 text-base leading-relaxed mb-10">
+                スキンケアは煩雑な重ね塗りであるべきではなく、環境と肌の状態に応じた「精密な調合」であるべきです。私たちは不可逆的な物理的バリアの原理を利用して、コアベースと効能エッセンスを分離させます。手のひらでの「即時的な油と水の乳化の美学」を通じて、成分を正確に届けます。
+            </p>
+
+            <!-- 核心基底雙引領 -->
+            <div class="mb-12">
+                <h4 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-layer-group text-emerald-600"></i> Phase 1: コアベースのダブルリード（即時乳化キャリア）
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- [源] AQUA -->
+                    <div class="glass-card p-6 rounded-2xl shadow-sm border-l-4 border-l-blue-400">
+                        <div class="relative w-full h-72 md:h-96 mb-5 rounded-xl overflow-hidden border border-slate-200 bg-slate-50">
+                            <img src="源.jpg" alt="[源] AQUA" class="w-full h-full object-contain object-center transition-transform duration-500 hover:scale-105 p-2">
+                        </div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-droplet"></i>
+                            </div>
+                            <h5 class="text-lg font-bold text-slate-900">[源] AQUA バイオミメティック起動技術</h5>
+                        </div>
+                        <ul class="text-sm text-slate-700 space-y-2 mt-3 pl-1">
+                            <li><strong class="text-blue-700">皮膚のバイオミメティックロジック：</strong>マイクロ分子ヒアルロン酸を利用して天然保湿因子（NMF）を模倣し、肌の防御的な緊張を和らげます。</li>
+                            <li><strong class="text-blue-700">AQUALANCE™ 浸透圧調整：</strong>イオン濃度を調整し、単なる外部からの水分補給ではなく、乾燥した細胞が能動的に水分を吸収するように促します。</li>
+                            <li><strong class="text-blue-700">起動ミッション：</strong>触れてから60秒で硬くなった角質を柔らかくし、その後の効能エッセンスのための「精密なデリバリー」の窓を開きます。</li>
+                        </ul>
+                    </div>
+                    <!-- [潤] OLEA -->
+                    <div class="glass-card p-6 rounded-2xl shadow-sm border-l-4 border-l-emerald-500">
+                        <div class="relative w-full h-72 md:h-96 mb-5 rounded-xl overflow-hidden border border-slate-200 bg-slate-50">
+                            <img src="潤.jpg" alt="[潤] OLEA" class="w-full h-full object-contain object-center transition-transform duration-500 hover:scale-105 p-2">
+                        </div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <h5 class="text-lg font-bold text-slate-900">[潤] OLEA バイオミメティック再構築技術</h5>
+                        </div>
+                        <ul class="text-sm text-slate-700 space-y-2 mt-3 pl-1">
+                            <li><strong class="text-emerald-700">脂質のバイオミメティックロジック：</strong>人間の皮脂に極めて近いバージンオリーブオイルをキャリアとして使用し、セラミドを組み合わせます。</li>
+                            <li><strong class="text-emerald-700">物理的防御壁：</strong>[源]と結合して乳化し、ダメージを受けた角質の隙間に入り込んで埋め、安定した保護膜を形成します。</li>
+                            <li><strong class="text-emerald-700">バリアロック：</strong>安定した環境を構築し、後から加える効能エッセンスの流失や温度差による劣化を防ぎます。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 功效精華調配 -->
+            <div>
+                <h4 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-flask-vial text-emerald-600"></i> Phase 2: 4つの高度な効能ブレンド（精密な滴下）
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- [丰] PLENA 賦活亮采組合 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow hover:shadow-md transition-all">
+                        <div class="relative w-full h-72 md:h-96 mb-5 rounded-xl overflow-hidden border border-slate-100 bg-slate-50">
+                            <img src="丰.jpg" alt="[丰] PLENA" class="w-full h-full object-contain object-center transition-transform duration-500 hover:scale-105 p-2">
+                        </div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h5 class="font-bold text-lg text-slate-900">[丰] PLENA 活性化＆ブライトニングコンビネーション</h5>
+                                <p class="text-xs text-slate-500 mt-1 font-medium">[源] AQUA + [潤] OLEA + [丰] PLENA</p>
+                            </div>
+                            <span class="bg-amber-100 text-amber-800 text-xs font-bold px-2 py-1 rounded">防御 / 透明感</span>
+                        </div>
+                        <div class="mb-4">
+                            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] px-2 py-1 rounded-full mr-1 mb-1">10-HDA (ローヤルゼリー)</span>
+                            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] px-2 py-1 rounded-full mr-1 mb-1">サジーエキス (フラボノイド)</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                            <strong class="text-slate-900">機序：</strong>10-HDAを利用してケラチノサイトのタイトジャンクションタンパク質の発現を促進。サジーが環境の酸化ストレスを中和します。
+                        </p>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            <strong class="text-slate-900">体感：</strong>自立的な保水力を高め、徹夜によるくすみを改善し、「8時間ぐっすり眠った」ようなフレッシュな印象をもたらします。
+                        </p>
+                    </div>
+
+                    <!-- [炁] Qi 時光修護組合 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow hover:shadow-md transition-all">
+                        <div class="relative w-full h-72 md:h-96 mb-5 rounded-xl overflow-hidden border border-slate-100 bg-slate-50">
+                            <img src="炁.jpg" alt="[炁] Qi" class="w-full h-full object-contain object-center transition-transform duration-500 hover:scale-105 p-2">
+                        </div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h5 class="font-bold text-lg text-slate-900">[炁] Qi タイムリペアコンビネーション</h5>
+                                <p class="text-xs text-slate-500 mt-1 font-medium">[源] AQUA + [潤] OLEA + [炁] Qi</p>
+                            </div>
+                            <span class="bg-purple-100 text-purple-800 text-xs font-bold px-2 py-1 rounded">ハリ / シワ改善</span>
+                        </div>
+                        <div class="mb-4">
+                            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] px-2 py-1 rounded-full mr-1 mb-1">ジンセノサイド加水分解エキス</span>
+                            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] px-2 py-1 rounded-full mr-1 mb-1">Matrixyl ペンタペプチド</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                            <strong class="text-slate-900">機序：</strong>マイクロ分子のジンセノサイドが肌の代謝をサポート。ペンタペプチドがレーダー信号波のように真皮層の奥深くまで浸透し、コラーゲン合成を引き起こします。
+                        </p>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            <strong class="text-slate-900">体感：</strong>真皮と表皮の接合部（DEJ）の結合を強化し、小ジワを深く滑らかにし、肌にシルクのような滑らかなツヤを取り戻します。
+                        </p>
+                    </div>
+
+                    <!-- [澤] ROSIDA 淨白水漾組合 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow hover:shadow-md transition-all">
+                        <div class="relative w-full h-72 md:h-96 mb-5 rounded-xl overflow-hidden border border-slate-100 bg-slate-50">
+                            <img src="澤.jpg" alt="[澤] ROSIDA" class="w-full h-full object-contain object-center transition-transform duration-500 hover:scale-105 p-2">
+                        </div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h5 class="font-bold text-lg text-slate-900">[澤] ROSIDA クリアホワイト＆モイスチャーコンビネーション</h5>
+                                <p class="text-xs text-slate-500 mt-1 font-medium">[源] AQUA + [潤] OLEA + [澤] ROSIDA</p>
+                            </div>
+                            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2 py-1 rounded">美白 / クリア</span>
+                        </div>
+                        <div class="mb-4">
+                            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] px-2 py-1 rounded-full mr-1 mb-1">トラネキサム酸 (Tranexamic Acid)</span>
+                            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] px-2 py-1 rounded-full mr-1 mb-1">加水分解ローヤルゼリーマイクロ分子ペプチド</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                            <strong class="text-slate-900">機序：</strong>トラネキサム酸が根本からメラニンの活性を安定させ、ターゲットに働きかけます。加水分解ペプチドが再構築に必要なアミノ酸を提供します。
+                        </p>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            <strong class="text-slate-900">体感：</strong>くすみのポイントを的確に防御し、内側から外側へクリアでほのかな輝きを放ち、美白を追求すると同時に肌の状態を安定させます。
+                        </p>
+                    </div>
+
+                    <!-- [蘊] AUREA 鎏光滋補組合 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow hover:shadow-md transition-all">
+                        <div class="relative w-full h-72 md:h-96 mb-5 rounded-xl overflow-hidden border border-slate-100 bg-slate-50">
+                            <img src="蘊.jpg" alt="[蘊] AUREA" class="w-full h-full object-contain object-center transition-transform duration-500 hover:scale-105 p-2">
+                        </div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h5 class="font-bold text-lg text-slate-900">[蘊] AUREA ゴールドナリッシングコンビネーション</h5>
+                                <p class="text-xs text-slate-500 mt-1 font-medium">[源] AQUA + [潤] OLEA + [蘊] AUREA</p>
+                            </div>
+                            <span class="bg-orange-100 text-orange-800 text-xs font-bold px-2 py-1 rounded">極潤 / 修復</span>
+                        </div>
+                        <div class="mb-4">
+                            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] px-2 py-1 rounded-full mr-1 mb-1">Omega-7 (サジーオイル)</span>
+                            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] px-2 py-1 rounded-full mr-1 mb-1">植物ステロール + セラミド</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                            <strong class="text-slate-900">機序：</strong>植物ステロールが細胞の二重膜構造を安定させます。高濃度のOmega-7が極度に乾燥した角質のひび割れを深く潤します。
+                        </p>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            <strong class="text-slate-900">体感：</strong>経表皮水分蒸散量（TEWL）を減少させ、冷たい風にさらされた極度の乾燥肌に物理的な保護膜と琥珀のような輝きを提供します。
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 合規聲明 -->
+        <footer class="text-sm text-slate-700 space-y-6 border-t border-slate-300 pt-12 pb-24 px-4">
+            <p><strong>性質についての説明：</strong>当ブランドの製品は「一般化粧品」および「一般食品」に属します。すべての技術的説明は、物理的特性と研究開発のロジックを詳述することを目的としており、いかなる病気の予防、診断、または治療効果も有するものではありません。</p>
+            <p><strong>データソース：</strong>言及されている分子量（Da）、抽出データ、および実験指標は、嘉義産業革新研究開発センターなどの専門機関による実験室での検証結果に基づいています。そのうち、高麗人参加水分解エキスの特定の成分は変換により1.28 mg/gに向上しています。</p>
+            <p><strong>体感の違い：</strong>実際のスキンケアの体感や吸収効率は、個人の肌質、その時の気候、生活習慣に影響されます。</p>
+            <div class="text-center py-8 opacity-90">
+                <p class="font-bold text-slate-900">&copy; EssZenbio 臻萃研 · コアサイエンスと生理的適合性の実践</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- 畫面捲動偵測腳本與音效控制 -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const video = document.getElementById('ritual-video');
+            
+            // ブラウザがIntersectionObserverをサポートしているか確認（モダンブラウザはすべてサポート）
+            if (video && 'IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        // 動画が30％画面に入ったときに自動でミュート再生（ブラウザの仕様に準拠）
+                        if (entry.isIntersecting) {
+                            video.play().catch(err => console.log("自動再生がブロックされました:", err));
+                        } else {
+                            // 画面から離れたときに自動で一時停止し、パフォーマンスを節約
+                            video.pause();
+                        }
+                    });
+                }, { threshold: 0.3 });
+                
+                observer.observe(video);
+            }
+        });
+
+        // 動画の音声オンオフを制御する関数
+        function toggleMute() {
+            const video = document.getElementById('ritual-video');
+            const icon = document.getElementById('mute-icon');
+            
+            if (video.muted) {
+                video.muted = false; // ミュート解除
+                icon.classList.remove('fa-volume-xmark');
+                icon.classList.add('fa-volume-high'); // 音声ありのアイコンに変更
+            } else {
+                video.muted = true; // ミュート
+                icon.classList.remove('fa-volume-high');
+                icon.classList.add('fa-volume-xmark'); // ミュートアイコンに変更
+            }
+        }
+    </script>
+</body>
+</html>
